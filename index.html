@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antony Ajitha Mary — AI, Data &amp; Full-Stack Portfolio</title>
+  <meta name="description" content="Portfolio of Antony Ajitha Mary — B.Tech Artificial Intelligence and Data Science student building RAG assistants, full-stack web apps, and data-driven solutions.">
+  <meta property="og:title" content="Antony Ajitha Mary — Portfolio">
+  <meta property="og:description" content="Vibrant portfolio showcasing AI/RAG systems, full-stack projects, internships, certifications, and achievements.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FF5C5C'/%3E%3Cstop offset='52%25' stop-color='%237C3AED'/%3E%3Cstop offset='100%25' stop-color='%232563EB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='28' fill='%23fff'%3EAA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient pastel-vibrant background glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-coral"></div>
+    <div class="glow glow-violet"></div>
+    <div class="glow glow-blue"></div>
+    <div class="dot-grid"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Antony Ajitha Mary Home">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-name">Ajitha<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Education</a>
+        <a href="#contact" class="nav-cta">Let&rsquo;s Talk</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#credentials">Education &amp; Awards</a>
+      <a href="#contact" class="mobile-nav-cta">Let&rsquo;s Talk</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.Tech AI &amp; Data Science &bull; Class of 2027
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="text-ink">Antony Ajitha Mary</span><span class="accent-comma">.</span><br>
+            I build <span class="gradient-text">vibrant AI &amp; web</span> experiences.
+          </h1>
+
+          <p class="hero-subtitle">
+            AI &amp; Data Science student from Tirunelveli crafting context-grounded <strong>RAG assistants</strong>, <strong>REST APIs</strong>, <strong>React apps</strong>, and data-driven solutions&mdash;with a keen eye for testing, debugging, and reviewing AI-generated code.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            <button type="button" class="btn btn-soft" id="print-resume-btn">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Save / Print PDF
+            </button>
+          </div>
+
+          <div class="hero-socials" aria-label="Quick contact and social links">
+            <a href="https://github.com/Ajitha0508" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.99 10.99 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/ajithamary05" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:aji0508mary@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6 10-6"/></svg>
+              Email Me
+            </a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Portfolio Highlights">
+            <div class="stat-item">
+              <dt>CGPA</dt>
+              <dd class="stat-coral">8.1<span class="stat-sub">/10</span></dd>
+            </div>
+            <div class="stat-item">
+              <dt>Live Demos</dt>
+              <dd class="stat-violet">03</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Internships</dt>
+              <dd class="stat-blue">02</dd>
+            </div>
+            <div class="stat-item">
+              <dt>INTELLECT&rsquo;24</dt>
+              <dd class="stat-coral">1st</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Clean Framed Photo Slot -->
+        <div class="hero-visual">
+          <div class="photo-card-wrap">
+            <div class="floating-badge badge-top-left" aria-hidden="true">
+              <span class="badge-icon badge-icon-violet">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </span>
+              <span>AI &amp; RAG Systems</span>
+            </div>
+
+            <div class="photo-frame" id="photo-frame">
+              <div class="photo-frame-inner">
+                <!-- Automatically displayed once assets/profile.jpg is added -->
+                <img
+                  id="profile-photo"
+                  class="profile-photo"
+                  src="assets/profile.jpg"
+                  alt="Portrait of Antony Ajitha Mary"
+                  width="420"
+                  height="500"
+                  hidden
+                >
+
+                <!-- Clean styled placeholder slot until user drops their photo -->
+                <div class="photo-placeholder" id="photo-placeholder">
+                  <div class="placeholder-monogram" aria-hidden="true">AA</div>
+                  <p class="placeholder-label">Your Photo Slot</p>
+                  <p class="placeholder-hint">
+                    Save your portrait as <code>assets/profile.jpg</code> and refresh to see it framed here.
+                  </p>
+                  <label class="preview-upload-btn" for="photo-preview-input">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    Preview Photo
+                  </label>
+                  <input type="file" id="photo-preview-input" accept="image/*" class="sr-only">
+                </div>
+              </div>
+
+              <div class="photo-caption">
+                <div>
+                  <p class="caption-name">Antony Ajitha Mary</p>
+                  <p class="caption-role">AI &amp; Data Science &bull; Tirunelveli, TN</p>
+                </div>
+                <span class="caption-badge">2027</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-right" aria-hidden="true">
+              <span class="badge-icon badge-icon-coral">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              </span>
+              <span>INTELLECT&rsquo;24 Winner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Skills Ribbon with Pause/Play Control (WCAG 2.2.2) -->
+    <div class="marquee-band" aria-label="Core technologies">
+      <div class="marquee-viewport">
+        <div class="marquee-track" id="marquee-track">
+          <div class="marquee-group">
+            <span>Python</span><i aria-hidden="true">&bull;</i>
+            <span>FastAPI &amp; REST APIs</span><i aria-hidden="true">&bull;</i>
+            <span>React &amp; JavaScript</span><i aria-hidden="true">&bull;</i>
+            <span>RAG &amp; ChromaDB</span><i aria-hidden="true">&bull;</i>
+            <span>Machine Learning</span><i aria-hidden="true">&bull;</i>
+            <span>Computer Vision (OpenCV)</span><i aria-hidden="true">&bull;</i>
+            <span>SQL &amp; MySQL</span><i aria-hidden="true">&bull;</i>
+            <span>Software Testing &amp; Debugging</span><i aria-hidden="true">&bull;</i>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Python</span><i>&bull;</i>
+            <span>FastAPI &amp; REST APIs</span><i>&bull;</i>
+            <span>React &amp; JavaScript</span><i>&bull;</i>
+            <span>RAG &amp; ChromaDB</span><i>&bull;</i>
+            <span>Machine Learning</span><i>&bull;</i>
+            <span>Computer Vision (OpenCV)</span><i>&bull;</i>
+            <span>SQL &amp; MySQL</span><i>&bull;</i>
+            <span>Software Testing &amp; Debugging</span><i>&bull;</i>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="marquee-toggle" id="marquee-toggle" aria-label="Pause scrolling skills strip">Pause</button>
+    </div>
+
+    <!-- About Bento Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-violet">About Me</span>
+          <h2>Turning curiosity in AI into working software.</h2>
+        </div>
+
+        <div class="about-bento">
+          <article class="bento-card bento-main reveal">
+            <p class="bento-kicker">Summary</p>
+            <p class="about-lead">
+              I&rsquo;m a <strong>B.Tech Artificial Intelligence and Data Science</strong> student (expected May 2027) passionate about building reliable, human-friendly applications powered by Python, SQL, Machine Learning, and modern web technologies.
+            </p>
+            <p class="about-body">
+              From engineering a RAG-based codebase assistant with ChromaDB and AST security checks to completing two project-trainee internships in software development and data analysis, I love bridging clean backend logic, clear analytics, and intuitive interfaces. I also enjoy prompt engineering and carefully reviewing AI-generated code with tools like Antigravity and GitHub Copilot.
+            </p>
+          </article>
+
+          <article class="bento-card bento-accent-blue reveal">
+            <div class="bento-icon icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>Current Focus</h3>
+            <p>RAG pipelines, LLM integration, prompt engineering, automated testing, and reviewing AI-assisted codebases for reliability.</p>
+          </article>
+
+          <article class="bento-card bento-accent-coral reveal">
+            <div class="bento-icon icon-coral" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Based In</h3>
+            <p><strong>Tirunelveli, Tamil Nadu</strong><br>Studying at P.S.R Engineering College, Sivakasi.</p>
+          </article>
+
+          <article class="bento-card bento-accent-violet reveal">
+            <div class="bento-icon icon-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+            </div>
+            <h3>How I Work</h3>
+            <p>Strong in testing, debugging, and project documentation&mdash;turning complex concepts into maintainable, demo-ready apps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-blue">Technical Toolkit</span>
+          <h2>Skills across AI, full-stack &amp; analytics.</h2>
+          <p class="section-desc">Core technologies, frameworks, and tools I use to design, build, test, and analyze projects.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card accent-coral reveal">
+            <div class="skill-header">
+              <span class="skill-icon icon-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+              </span>
+              <h3>Programming &amp; Databases</h3>
+            </div>
+            <ul class="pill-list">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-violet reveal">
+            <div class="skill-header">
+              <span class="skill-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><path d="M8 14l2 2 4-4"/></svg>
+              </span>
+              <h3>Web Technologies</h3>
+            </div>
+            <ul class="pill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-blue reveal">
+            <div class="skill-header">
+              <span class="skill-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </span>
+              <h3>Backend &amp; Testing</h3>
+            </div>
+            <ul class="pill-list">
+              <li>REST API Development</li>
+              <li>Software Testing</li>
+              <li>Debugging</li>
+              <li>FastAPI</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-violet skill-card-wide reveal">
+            <div class="skill-header">
+              <span class="skill-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v1a3 3 0 0 1 3 3v1a2 2 0 0 1 0 4v1a3 3 0 0 1-3 3v1a4 4 0 0 1-8 0v-1a3 3 0 0 1-3-3v-1a2 2 0 0 1 0-4v-1a3 3 0 0 1 3-3V6a4 4 0 0 1 4-4Z"/></svg>
+              </span>
+              <h3>AI / Machine Learning &amp; Data</h3>
+            </div>
+            <ul class="pill-list">
+              <li>Artificial Intelligence</li>
+              <li>Machine Learning</li>
+              <li>Computer Vision</li>
+              <li>OpenCV</li>
+              <li>Face Recognition</li>
+              <li>Data Analytics</li>
+              <li>RAG</li>
+              <li>ChromaDB</li>
+              <li>LLM Integration</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-coral reveal">
+            <div class="skill-header">
+              <span class="skill-icon icon-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"/></svg>
+              </span>
+              <h3>AI-Assisted Development</h3>
+            </div>
+            <ul class="pill-list">
+              <li>Antigravity</li>
+              <li>GitHub Copilot</li>
+              <li>Prompt Engineering</li>
+            </ul>
+          </article>
+
+          <article class="skill-card accent-blue reveal">
+            <div class="skill-header">
+              <span class="skill-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <h3>Tools &amp; Workflow</h3>
+            </div>
+            <ul class="pill-list">
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>Microsoft Excel</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <span class="eyebrow eyebrow-coral">Featured Work</span>
+            <h2>Live projects built from idea to deployment.</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All (3)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">AI &amp; RAG</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="fullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web App</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: CodeMind AI -->
+          <article class="project-card reveal" data-category="ai fullstack">
+            <div class="project-media media-violet">
+              <img src="assets/codemind-ai.jpg" alt="Abstract 3D editorial illustration representing CodeMind AI semantic code indexing and vector search" width="640" height="360" loading="lazy">
+              <span class="project-badge badge-violet">AI &amp; RAG</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">CodeMind AI &ndash; Codebase Analysis</h3>
+              <p class="project-desc">
+                RAG-based codebase assistant that indexes GitHub repositories in ChromaDB for context-grounded Q&amp;A with file &amp; line citations, AST security checks, AI-generated tests, and 20 automated pytest tests.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>React</li>
+                <li>ChromaDB</li>
+                <li>RAG</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft" data-open-project="codemind">
+                  View Details
+                </button>
+                <a href="https://ai-based-codebase-analysis.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-violet">
+                  Live Demo
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13L17 3M10 3h7v7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Fog-Based Smart Parking -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-media media-blue">
+              <img src="assets/fog-parking.jpg" alt="Abstract 3D editorial illustration of a multi-level smart parking structure with fog-computing wireless rings" width="640" height="360" loading="lazy">
+              <span class="project-badge badge-blue">Full-Stack</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Fog-Based Smart Parking System</h3>
+              <p class="project-desc">
+                Simulated fog-computing smart parking platform featuring real-time slot availability, QR-based reservations and entry validation, role-based access (user, staff, admin), and fog-node latency analytics.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Python</li>
+                <li>React</li>
+                <li>REST API</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft" data-open-project="parking">
+                  View Details
+                </button>
+                <a href="https://smart-parking-frontend-mz5x.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-blue">
+                  Live Demo
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13L17 3M10 3h7v7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: DiagnoAI -->
+          <article class="project-card reveal" data-category="ai web">
+            <div class="project-media media-coral">
+              <img src="assets/diagno-ai.jpg" alt="Abstract 3D editorial illustration of translucent health cards and pulse waves for DiagnoAI" width="640" height="360" loading="lazy">
+              <span class="project-badge badge-coral">Web App</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">DiagnoAI &ndash; Symptom Pattern Tool</h3>
+              <p class="project-desc">
+                Interactive web-based tool that scores symptom combinations to identify the closest health pattern, delivering explainable results, risk-level indicators, and general wellness guidance.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Lovable</li>
+                <li>Web App</li>
+                <li>Explainable UI</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-soft" data-open-project="diagno">
+                  View Details
+                </button>
+                <a href="https://ai-diagno.lovable.app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-coral">
+                  Live Demo
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13L17 3M10 3h7v7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-note reveal">
+          Explore more repositories and code experiments on
+          <a href="https://github.com/Ajitha0508" target="_blank" rel="noopener noreferrer">github.com/Ajitha0508</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Internship Experience Section -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-blue">Internship Experience</span>
+          <h2>Hands-on industry exposure in dev &amp; analytics.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-violet" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-date date-violet">Dec 2025</span>
+                  <h3>Project Trainee</h3>
+                  <p class="timeline-org">Antillo Consultancy Pvt. Ltd &bull; Chennai, Tamil Nadu</p>
+                </div>
+                <span class="timeline-tag tag-violet">Data Analytics</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Assisted in data analysis and report preparation to support business decision-making.</li>
+                <li>Gained practical exposure to business analytics tools and industry-oriented problem-solving techniques.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-coral" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-date date-coral">Dec 2024</span>
+                  <h3>Project Trainee</h3>
+                  <p class="timeline-org">8 Queens Pvt Ltd &bull; Chennai, Tamil Nadu</p>
+                </div>
+                <span class="timeline-tag tag-coral">Software Development</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Contributed to software development tasks, including coding, testing, and debugging.</li>
+                <li>Gained hands-on experience in software development practices and project documentation.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Achievements -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-violet">Background &amp; Recognition</span>
+          <h2>Education, certifications &amp; achievements.</h2>
+        </div>
+
+        <div class="credentials-layout">
+          <!-- Education Column -->
+          <div class="cred-col reveal">
+            <h3 class="col-title">
+              <span class="col-dot dot-blue" aria-hidden="true"></span>
+              Education
+            </h3>
+            <div class="edu-stack">
+              <article class="edu-card edu-primary">
+                <div class="edu-meta">
+                  <span class="edu-date">Aug 2023 &ndash; May 2027 (Expected)</span>
+                  <span class="score-badge score-blue">CGPA 8.1 / 10</span>
+                </div>
+                <h4>B.Tech in Artificial Intelligence and Data Science</h4>
+                <p>P.S.R Engineering College, Sivakasi, Tamil Nadu</p>
+              </article>
+
+              <article class="edu-card">
+                <div class="edu-meta">
+                  <span class="edu-date">Jun 2022 &ndash; Mar 2023</span>
+                  <span class="score-badge score-violet">75%</span>
+                </div>
+                <h4>Higher Secondary Certificate (Science Stream)</h4>
+                <p>St. Ignatius Convent Hr. Sec. School, Tirunelveli, Tamil Nadu</p>
+              </article>
+
+              <article class="edu-card">
+                <div class="edu-meta">
+                  <span class="edu-date">Jun 2020 &ndash; Mar 2021</span>
+                  <span class="score-badge score-coral">SSLC</span>
+                </div>
+                <h4>Secondary School Leaving Certificate</h4>
+                <p>St. Ignatius Convent Hr. Sec. School, Tirunelveli, Tamil Nadu</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Certifications & Achievements Column -->
+          <div class="cred-col reveal">
+            <h3 class="col-title">
+              <span class="col-dot dot-coral" aria-hidden="true"></span>
+              Achievements
+            </h3>
+            <div class="achievement-grid">
+              <article class="achievement-card ach-coral">
+                <span class="ach-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                </span>
+                <div>
+                  <h4>First Prize Winner &ndash; INTELLECT&rsquo;24</h4>
+                  <p>Government Engineering College, Coimbatore</p>
+                </div>
+              </article>
+
+              <article class="achievement-card ach-violet">
+                <span class="ach-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <h4>Conducted an Ethical Hacking Workshop</h4>
+                  <p>P.S.R Engineering College</p>
+                </div>
+              </article>
+
+              <article class="achievement-card ach-blue">
+                <span class="ach-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </span>
+                <div>
+                  <h4>Certificate of Achievement &ndash; PORTALAM</h4>
+                  <p>Recognized for volunteer contribution and service</p>
+                </div>
+              </article>
+            </div>
+
+            <h3 class="col-title col-title-spaced">
+              <span class="col-dot dot-violet" aria-hidden="true"></span>
+              Certifications
+            </h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-issuer issuer-blue">Microsoft</span>
+                <span class="cert-name">Business Analytics with Excel</span>
+              </li>
+              <li>
+                <span class="cert-issuer issuer-violet">HP</span>
+                <span class="cert-name">AI for Beginners</span>
+              </li>
+              <li>
+                <span class="cert-issuer issuer-coral">HP</span>
+                <span class="cert-name">Critical Thinking in the AI Era</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="contact-info">
+            <span class="eyebrow eyebrow-coral">Get in Touch</span>
+            <h2>Let&rsquo;s build something bold &amp; smart together.</h2>
+            <p class="contact-lead">
+              I&rsquo;m open to internships, project collaborations, and entry-level opportunities in AI, Data Science, Full-Stack Development, and Software Testing.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <span class="contact-icon icon-coral" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 6 10-6"/></svg>
+                </span>
+                <div class="contact-text">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:aji0508mary@gmail.com">aji0508mary@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="aji0508mary@gmail.com" data-copy-label="Email">Copy</button>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-icon icon-blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div class="contact-text">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918148583310">+91 81485 83310</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="8148583310" data-copy-label="Phone number">Copy</button>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-icon icon-violet" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div class="contact-text">
+                  <span class="contact-label">Location</span>
+                  <span>Tirunelveli, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/Ajitha0508" target="_blank" rel="noopener noreferrer" class="social-pill pill-dark">
+                GitHub &nearr;
+              </a>
+              <a href="https://www.linkedin.com/in/ajithamary05" target="_blank" rel="noopener noreferrer" class="social-pill pill-blue">
+                LinkedIn &nearr;
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send a quick message</h3>
+            <p class="form-note">Opens your email app pre-filled, or lets you copy the message with one click.</p>
+
+            <div class="field-group">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Priya Sharma" autocomplete="name" required>
+            </div>
+
+            <div class="field-group">
+              <label for="sender-email">Your Email</label>
+              <input id="sender-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+
+            <div class="field-group">
+              <label for="sender-subject">Subject</label>
+              <input id="sender-subject" name="subject" type="text" placeholder="Internship Opportunity / Project Collaboration" required>
+            </div>
+
+            <div class="field-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Ajitha, I checked out your portfolio and would love to connect..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Compose Email
+                <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 2.5 9 11M17.5 2.5l-5.5 15-3-6.5-6.5-3 15-5.5Z"/></svg>
+              </button>
+              <button type="button" class="btn btn-outline" id="copy-message-btn">
+                Copy Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> <strong>Antony Ajitha Mary</strong>. Crafted with pure HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="#top" class="back-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native accessible Project Case Study Modal -->
+  <dialog id="project-modal" class="project-modal" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <span class="project-badge" id="modal-badge">Project</span>
+        <form method="dialog">
+          <button type="submit" class="modal-close" aria-label="Close project details" autofocus>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="modal-media">
+        <img id="modal-image" src="assets/codemind-ai.jpg" alt="" width="720" height="405">
+      </div>
+
+      <div class="modal-content">
+        <h1 id="modal-title" class="modal-title">Project Title</h1>
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <h2 class="modal-subtitle">Key Highlights</h2>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+
+        <h2 class="modal-subtitle">Tech Stack</h2>
+        <ul id="modal-stack" class="pill-list"></ul>
+
+        <div class="modal-footer-actions">
+          <a id="modal-demo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Open Live Demo
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13L17 3M10 3h7v7"/></svg>
+          </a>
+          <form method="dialog">
+            <button type="submit" class="btn btn-outline">Close</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Live Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
